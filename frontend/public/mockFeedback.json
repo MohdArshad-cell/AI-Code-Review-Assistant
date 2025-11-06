@@ -1,0 +1,7 @@
+{
+  "readability": "The variable 'data' is too vague. Consider renaming it to 'userProfile' for clarity. The function 'proc()' should be renamed to 'processUserData()' to better describe its purpose.",
+  "optimization": "The function uses nested loops which can be inefficient (O(n^2)). Consider using a HashMap or Dictionary for O(n) lookup to improve performance.",
+  "security": "Critical: The function appears to be vulnerable to SQL Injection. User input is directly concatenated into a SQL query. Use parameterized queries or an ORM to fix this.",
+  "suggested_code": "function processUserData(user) {\n  // Improved code with parameterized query\n  const sql = 'SELECT * FROM users WHERE id = ?';\n  db.query(sql, [user.id], (err, results) => {\n    // ... handle results\n  });\n}",
+  "qualityScore": 6.8
+}
