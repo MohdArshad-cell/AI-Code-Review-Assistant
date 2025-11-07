@@ -1,6 +1,6 @@
 import React from 'react';
 // Import 'DiffMethod' along with the default export
-import ReactDiffViewer, { DiffMethod } from 'react-diff-viewer'; 
+import ReactDiffViewer, { DiffMethod } from 'react-diff-viewer-continued'; 
 
 // Define the component's props
 interface CodeDiffViewerProps {
